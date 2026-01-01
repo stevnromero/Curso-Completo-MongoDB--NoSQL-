@@ -1,0 +1,67 @@
+[
+  {
+    "_id": "1e644a43-3be6-45f8-bb2b-8436a8ca8698",
+    "nivel": "WARN",
+    "servicio": "api-backend",
+    "mensaje": "Evento del sistema",
+    "usuario": "usuario2@correo.com",
+    "ip": "192.168.1.32",
+    "extra": {
+      "latencia_ms": 432,
+      "endpoint": "/login"
+    },
+    "timestamp": "2025-12-25T03:19:43.466448"
+  },
+  {
+    "_id": "a9872188-5ee0-44c4-8557-443928a2609c",
+    "nivel": "WARN",
+    "servicio": "api-backend",
+    "mensaje": "Evento del sistema",
+    "usuario": "usuario2@correo.com",
+    "ip": "192.168.1.241",
+    "extra": {
+      "latencia_ms": 209,
+      "endpoint": "/login"
+    },
+    "timestamp": "2025-12-25T03:19:43.466472"
+  },
+  {
+    "_id": "d31a0298-7be2-4cec-9519-dc6938acf4fc",
+    "nivel": "WARN",
+    "servicio": "api-backend",
+    "mensaje": "Evento del sistema",
+    "usuario": "usuario4@correo.com",
+    "ip": "192.168.1.51",
+    "extra": {
+      "latencia_ms": 179,
+      "endpoint": "/login"
+    },
+    "timestamp": "2025-12-25T03:19:43.466492"
+  },
+  {
+    "_id": "d8920e15-00e5-488b-a470-e7f411214aca",
+    "nivel": "WARN",
+    "servicio": "api-backend",
+    "mensaje": "Evento del sistema",
+    "usuario": "usuario2@correo.com",
+    "ip": "192.168.1.197",
+    "extra": {
+      "latencia_ms": 66,
+      "endpoint": "/login"
+    },
+    "timestamp": "2025-12-25T03:19:43.466510"
+  },
+  {
+    "_id": "df624aec-1b6e-4e63-8284-02c3827902ce",
+    "nivel": "WARN",
+    "servicio": "api-backend",
+    "mensaje": "Evento del sistema",
+    "usuario": "usuario2@correo.com",
+    "ip": "192.168.1.211",
+    "extra": {
+      "latencia_ms": 81,
+      "endpoint": "/login"
+    },
+    "timestamp": "2025-12-25T03:19:43.466521"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "_id": "1b419c36-9361-4d1d-9323-f8fb26d0d96c",
+    "sku": "SKU-1",
+    "nombre": "Producto1",
+    "precio": 418.52,
+    "stock": 19,
+    "activo": true,
+    "categorias": [
+      "electronica",
+      "hogar"
+    ],
+    "dimensiones": {
+      "alto": 39,
+      "ancho": 15,
+      "profundidad": 18
+    },
+    "proveedor": {
+      "nombre": "Proveedor SA",
+      "contacto": "ventas@proveedor.com"
+    }
+  },
+  {
+    "_id": "e050c83e-5416-426a-890d-b78708957563",
+    "sku": "SKU-2",
+    "nombre": "Producto2",
+    "precio": 76.64,
+    "stock": 9,
+    "activo": true,
+    "categorias": [
+      "electronica",
+      "hogar"
+    ],
+    "dimensiones": {
+      "alto": 12,
+      "ancho": 35,
+      "profundidad": 48
+    },
+    "proveedor": {
+      "nombre": "Proveedor SA",
+      "contacto": "ventas@proveedor.com"
+    }
+  },
+  {
+    "_id": "3abae112-f4b0-4f0e-8d13-b17f3df67ab1",
+    "sku": "SKU-3",
+    "nombre": "Producto3",
+    "precio": 417.21,
+    "stock": 37,
+    "activo": true,
+    "categorias": [
+      "electronica",
+      "hogar"
+    ],
+    "dimensiones": {
+      "alto": 28,
+      "ancho": 47,
+      "profundidad": 35
+    },
+    "proveedor": {
+      "nombre": "Proveedor SA",
+      "contacto": "ventas@proveedor.com"
+    }
+  },
+  {
+    "_id": "62d6a62c-b03e-40aa-80a6-5d416ff8234f",
+    "sku": "SKU-4",
+    "nombre": "Producto4",
+    "precio": 392.05,
+    "stock": 87,
+    "activo": true,
+    "categorias": [
+      "electronica",
+      "hogar"
+    ],
+    "dimensiones": {
+      "alto": 25,
+      "ancho": 12,
+      "profundidad": 48
+    },
+    "proveedor": {
+      "nombre": "Proveedor SA",
+      "contacto": "ventas@proveedor.com"
+    }
+  },
+  {
+    "_id": "af854c79-6ea3-44e6-905f-b4418efc18da",
+    "sku": "SKU-5",
+    "nombre": "Producto5",
+    "precio": 185.77,
+    "stock": 7,
+    "activo": true,
+    "categorias": [
+      "electronica",
+      "hogar"
+    ],
+    "dimensiones": {
+      "alto": 24,
+      "ancho": 14,
+      "profundidad": 11
+    },
+    "proveedor": {
+      "nombre": "Proveedor SA",
+      "contacto": "ventas@proveedor.com"
+    }
+  }
+]

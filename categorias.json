@@ -1,0 +1,52 @@
+[
+  {
+    "_id": "b1fdf8d3-26a8-443b-9d7d-d8d124212aaf",
+    "nombre": "electronica",
+    "descripcion": "Categoria de electronica",
+    "activa": true,
+    "metadata": {
+      "creado_por": "system",
+      "fecha": "2025-12-25T03:19:43.466293"
+    }
+  },
+  {
+    "_id": "e586f90e-7f2a-4121-bd2b-d1c3a4d5eec9",
+    "nombre": "hogar",
+    "descripcion": "Categoria de hogar",
+    "activa": true,
+    "metadata": {
+      "creado_por": "system",
+      "fecha": "2025-12-25T03:19:43.466303"
+    }
+  },
+  {
+    "_id": "c18fcc79-b49f-4eb4-a480-9298d8d9e472",
+    "nombre": "oficina",
+    "descripcion": "Categoria de oficina",
+    "activa": true,
+    "metadata": {
+      "creado_por": "system",
+      "fecha": "2025-12-25T03:19:43.466310"
+    }
+  },
+  {
+    "_id": "4b70a36f-49d6-410d-b0e1-fed99e2b1af5",
+    "nombre": "gaming",
+    "descripcion": "Categoria de gaming",
+    "activa": true,
+    "metadata": {
+      "creado_por": "system",
+      "fecha": "2025-12-25T03:19:43.466319"
+    }
+  },
+  {
+    "_id": "f226261f-e2a9-45e6-9438-feffada5e5b2",
+    "nombre": "otros",
+    "descripcion": "Categoria de otros",
+    "activa": true,
+    "metadata": {
+      "creado_por": "system",
+      "fecha": "2025-12-25T03:19:43.466326"
+    }
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "_id": "be856087-7b3b-4814-b189-b1914fe0506c",
+    "usuario_email": "usuario1@correo.com",
+    "productos": [
+      {
+        "sku": "SKU-1",
+        "cantidad": 5,
+        "precio_unitario": 418.52
+      }
+    ],
+    "total": 462.41,
+    "estado": "pagado",
+    "direccion_envio": {
+      "calle": "Av. Principal",
+      "numero": 579,
+      "ciudad": "CDMX",
+      "pais": "MX"
+    },
+    "fecha": "2025-12-25T03:19:43.466129"
+  },
+  {
+    "_id": "a2bae87b-d8ff-47d0-aaa9-9cb28886b7bd",
+    "usuario_email": "usuario2@correo.com",
+    "productos": [
+      {
+        "sku": "SKU-2",
+        "cantidad": 3,
+        "precio_unitario": 76.64
+      }
+    ],
+    "total": 575.22,
+    "estado": "pagado",
+    "direccion_envio": {
+      "calle": "Av. Principal",
+      "numero": 677,
+      "ciudad": "CDMX",
+      "pais": "MX"
+    },
+    "fecha": "2025-12-25T03:19:43.466157"
+  },
+  {
+    "_id": "e41a8356-bf29-423e-a2fe-8b41a7a70385",
+    "usuario_email": "usuario3@correo.com",
+    "productos": [
+      {
+        "sku": "SKU-3",
+        "cantidad": 4,
+        "precio_unitario": 417.21
+      }
+    ],
+    "total": 433.42,
+    "estado": "enviado",
+    "direccion_envio": {
+      "calle": "Av. Principal",
+      "numero": 210,
+      "ciudad": "CDMX",
+      "pais": "MX"
+    },
+    "fecha": "2025-12-25T03:19:43.466170"
+  },
+  {
+    "_id": "62a90371-9727-424f-bb8f-c8069777bb3a",
+    "usuario_email": "usuario4@correo.com",
+    "productos": [
+      {
+        "sku": "SKU-4",
+        "cantidad": 2,
+        "precio_unitario": 392.05
+      }
+    ],
+    "total": 968.73,
+    "estado": "enviado",
+    "direccion_envio": {
+      "calle": "Av. Principal",
+      "numero": 858,
+      "ciudad": "CDMX",
+      "pais": "MX"
+    },
+    "fecha": "2025-12-25T03:19:43.466183"
+  },
+  {
+    "_id": "1d9668f1-55af-4250-a6f4-7bf783b34f04",
+    "usuario_email": "usuario5@correo.com",
+    "productos": [
+      {
+        "sku": "SKU-5",
+        "cantidad": 1,
+        "precio_unitario": 185.77
+      }
+    ],
+    "total": 118.19,
+    "estado": "pagado",
+    "direccion_envio": {
+      "calle": "Av. Principal",
+      "numero": 717,
+      "ciudad": "CDMX",
+      "pais": "MX"
+    },
+    "fecha": "2025-12-25T03:19:43.466195"
+  }
+]
