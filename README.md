@@ -1,6 +1,8 @@
 # Curso de MongoDB – Para Principiantes
 
-![MongoDB Logo](https://web-images.mongodb.com/_com_assets/cms/mongodb-logo-rgb-sketchy-8e5b65e7a9.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mongodb/mongo/master/docs/leaf.svg" width="180" alt="MongoDB Logo">
+</p>
 
 Repositorio de apoyo para el **Curso de MongoDB para Principiantes**, basado en la siguiente playlist de YouTube:  
 https://www.youtube.com/playlist?list=PLXXiznRYETLcJE_4U9qN2pysZOSYyL4Mh
