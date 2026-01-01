@@ -1,80 +1,86 @@
-# Curso de MongoDB – Para Principiantes
+# MongoDB Course – Professional Repository
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/mongodb/mongo/master/docs/leaf.svg" width="180" alt="MongoDB Logo">
 </p>
 
-Repositorio de apoyo para el **Curso de MongoDB para Principiantes**, basado en la siguiente playlist de YouTube:  
-https://www.youtube.com/playlist?list=PLXXiznRYETLcJE_4U9qN2pysZOSYyL4Mh
-
-Este repositorio está pensado para compartir el contenido del curso, facilitar el acceso a las clases y servir como referencia durante el aprendizaje.
+<p align="center">
+  <strong>MongoDB</strong><br>
+  Curso completo para principiantes
+</p>
 
 ---
 
-## 📌 Descripción
+## 📌 Descripción del curso
 
-MongoDB es una base de datos NoSQL orientada a documentos que permite trabajar con datos de forma flexible y escalable.  
-En este curso se cubren los conceptos fundamentales, herramientas y primeros pasos prácticos para comenzar a usar MongoDB en proyectos reales.
+Este repositorio contiene el material de referencia del **Curso de MongoDB para Principiantes**, basado en una playlist completa de YouTube.  
+El objetivo es proporcionar una guía clara, estructurada y profesional para aprender MongoDB desde cero, comprendiendo sus fundamentos, herramientas y uso práctico.
+
+MongoDB es una base de datos **NoSQL orientada a documentos**, ampliamente utilizada en aplicaciones modernas por su flexibilidad, escalabilidad y alto rendimiento.
+
+---
+
+## 🎯 Objetivos de aprendizaje
+
+Al finalizar el curso, el estudiante será capaz de:
+
+- Comprender qué es MongoDB y cuándo utilizarlo
+- Instalar y configurar herramientas oficiales
+- Trabajar con bases de datos, colecciones y documentos
+- Comprender los tipos de datos en MongoDB
+- Utilizar MongoDB Compass y MongoDB Atlas
+- Dar los primeros pasos en proyectos reales
 
 ---
 
 ## 📚 Contenido del curso
 
-### Clase 1 – ¿Qué es MongoDB?
-Introducción a MongoDB, conceptos básicos y casos de uso.  
-▶️ https://www.youtube.com/watch?v=nlOWsnO-d7Q
+El curso se encuentra organizado en una **playlist oficial**, donde las clases están numeradas y ordenadas progresivamente:
 
----
+🔗 **Playlist completa del curso**  
+https://www.youtube.com/playlist?list=PLXXiznRYETLcJE_4U9qN2pysZOSYyL4Mh
 
-### Clase 2 – Instalación de MongoDB Compass y conexión a Atlas
-Instalación de herramientas y conexión a una base de datos en la nube con MongoDB Atlas.  
-▶️ https://www.youtube.com/watch?v=keTtL5fFO0Y
-
----
-
-### Clase 3 – Tipos de datos en MongoDB
-Revisión de los tipos de datos más usados en MongoDB y su estructura en documentos.  
-▶️ https://www.youtube.com/watch?v=xUVox3WwVck
-
----
-
-> La lista completa de clases se encuentra en la playlist oficial del curso.
+Cada video corresponde a una lección del curso (1, 2, 3, 4, …) y debe seguirse en orden para una mejor comprensión.
 
 ---
 
 ## 🛠️ Herramientas utilizadas
 
-- MongoDB
-- MongoDB Compass
-- MongoDB Atlas
-- mongosh (Mongo Shell)
+- **MongoDB**
+- **MongoDB Compass**
+- **MongoDB Atlas**
+- **mongosh (Mongo Shell)**
 
 ---
 
-## 📋 Requisitos
+## 📋 Requisitos previos
 
 - Computadora con Windows, Linux o macOS
 - Conexión a Internet
-- Cuenta gratuita en MongoDB Atlas (opcional pero recomendada)
+- Conocimientos básicos de programación (recomendado)
+- Cuenta gratuita en MongoDB Atlas (opcional)
 
 ---
 
-## 📎 Recursos útiles
+## 📎 Recursos oficiales
 
 - Sitio oficial de MongoDB: https://www.mongodb.com/
 - Documentación oficial: https://www.mongodb.com/docs/
 
 ---
 
-## 🎓 Objetivo del repositorio
+## 📁 Uso del repositorio
 
-- Centralizar el contenido del curso
-- Facilitar el acceso a las clases
-- Compartir el material con compañeros
-- Servir como referencia rápida durante el aprendizaje
+Este repositorio está diseñado para:
+
+- Compartir el curso con compañeros
+- Centralizar el acceso al contenido
+- Servir como referencia durante el aprendizaje
+- Apoyar prácticas y apuntes personales
 
 ---
 
 ## 📄 Licencia
 
-Este material se comparte con fines **educativos**.
+Contenido compartido con fines **educativos**.
+
